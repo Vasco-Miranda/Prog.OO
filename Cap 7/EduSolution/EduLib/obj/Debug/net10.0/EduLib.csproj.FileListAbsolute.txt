@@ -1,0 +1,14 @@
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\bin\Debug\net10.0\EduLib.deps.json
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\bin\Debug\net10.0\EduLib.dll
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\bin\Debug\net10.0\EduLib.pdb
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.csproj.AssemblyReference.cache
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.AssemblyInfoInputs.cache
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.AssemblyInfo.cs
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.csproj.CoreCompileInputs.cache
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.sourcelink.json
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.dll
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\refint\EduLib.dll
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.pdb
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\ref\EduLib.dll
+D:\vasco\OneDrive - Universidade de Lisboa\Documentos\mine\CTeSP\POO\Cap 7\EduSolution\EduLib\obj\Debug\net10.0\EduLib.csproj.Up2Date

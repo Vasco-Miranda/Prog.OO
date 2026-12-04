@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EduApp/EduApp.csproj" />
+  <Project Path="EduLib/EduLib.csproj" />
+</Solution>

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\vasco\\source\\repos\\RHFormsApp\\RHFormsApp\\RHFormsApp.csproj",
+      "projectUniqueName": "D:\\vasco\\OneDrive - Universidade de Lisboa\\Documentos\\mine\\CTeSP\\POO\\Cap 4\\RHFormsApp\\RHFormsApp\\RHFormsApp.csproj",
       "projectName": "RHFormsApp",
-      "projectPath": "C:\\Users\\vasco\\source\\repos\\RHFormsApp\\RHFormsApp\\RHFormsApp.csproj",
+      "projectPath": "D:\\vasco\\OneDrive - Universidade de Lisboa\\Documentos\\mine\\CTeSP\\POO\\Cap 4\\RHFormsApp\\RHFormsApp\\RHFormsApp.csproj",
       "packagesPath": "C:\\Users\\vasco\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\vasco\\source\\repos\\RHFormsApp\\RHFormsApp\\obj\\",
+      "outputPath": "D:\\vasco\\OneDrive - Universidade de Lisboa\\Documentos\\mine\\CTeSP\\POO\\Cap 4\\RHFormsApp\\RHFormsApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\vasco\\AppData\\Roaming\\NuGet\\NuGet.Config",

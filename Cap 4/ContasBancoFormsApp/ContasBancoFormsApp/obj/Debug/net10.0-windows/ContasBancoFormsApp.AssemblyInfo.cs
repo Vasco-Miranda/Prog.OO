@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContasBancoFormsApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0172f33240b0fa290bb11ccb8d54b016a5642a85")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContasBancoFormsApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContasBancoFormsApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
